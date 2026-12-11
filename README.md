@@ -263,7 +263,8 @@ const { appearance, toggle, setAppearance } = useTheme();
 These can be removed once the fixes are released:
 
 - `@nativescript/core` and `@nativescript/vite` are installed from a pkg.pr.new
-  build (`3456c82`) of the `feat/linux` branch of [NativeScript/NativeScript](https://github.com/NativeScript/NativeScript).
+  build (`47465cf`) of the `feat/xbox` branch of [NativeScript/NativeScript](https://github.com/NativeScript/NativeScript)
+  ([#11730](https://github.com/NativeScript/NativeScript/pull/11730)), which builds on `feat/linux` and `feat/windows`.
 - `@nativescript/windows` is pinned to an exact beta, because a caret range
   would pick up newer betas before they're tested with this template.
 - `@nativescript/linux` is pinned to an exact alpha.
